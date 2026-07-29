@@ -1,0 +1,30 @@
+# Visual Studio 本地缓存
+.vs/
+out/
+build/
+x64/
+Debug/
+Release/
+
+# 编译中间文件
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# 用户临时文件
+*.user
+*.suo
+*.sdf
+*.opensdf
+
+# CMake 生成文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# 如果你不希望把 VTK 结果文件提交到仓库（可以提交也可忽略）
+*.vtk
